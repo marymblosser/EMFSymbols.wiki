@@ -1,1 +1,1 @@
-https://github.com/marymblosser/EMFSymbols/blob/master/EventCancelled.emf
+![](https://github.com/marymblosser/EMFSymbols/blob/master/EventCancelled.emf)
